@@ -68,6 +68,16 @@ I would say it is quite good on paper for terminal reading. My doubt is that it 
 
 ## 4. 10 Useful Free and Open Source Linux WhatsApp Clients - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2025/07/008-chat.png)
+**Projects:**
+- [WhatSie](https://github.com/keshavbhatt/whatsie): Feature rich WhatsApp Client for Desktop Linux
+- [nchat](https://github.com/d99kris/nchat): Terminal-based messaging client for Linux and macOS with Telegram, WhatsApp and Signal support
+- [ZapZap](https://github.com/rafatosta/zapzap): WhatsApp desktop application written in PyQt6 + PyQt6-WebEngine
+- [Karere](https://github.com/tobagin/karere): Gtk4 Whatsapp client
+- [whatscli](https://github.com/normen/whatscli): A command line interface for WhatsApp
+- [Whatsit](https://github.com/devlinman/whatsit): Qt6-Webengine based Whatsapp web Desktop client for Linux
+- [ElecWhat](https://github.com/piec/elecwhat): Simple desktop WhatsApp client for Linux
+- [Whatevr](https://github.com/codelif/whatevr): A Linux-first native WhatsApp Client
+- [WhatsApp Desktop](https://github.com/oOthkOo/whatsapp-desktop): Unofficial WhatsApp Desktop Client for OSX, Linux and Windows. Build with Electron
 **Source:** https://www.linuxlinks.com/useful-free-open-source-linux-whatsapp-clients/ · **Karakeep:** `ez1z88f2p9nit7izoyi066gl`
 
 **In short:** A roundup of ten free and open source Linux clients for WhatsApp, mostly wrappers and web clients. I would say none of them are worth it for my setup, since WhatsApp is not a service I run.
