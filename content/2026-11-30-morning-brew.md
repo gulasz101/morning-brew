@@ -492,6 +492,7 @@ I watched the demo build a container by hand with namespaces, chroot and cgroups
 
 ## 25. ZoteroBib - online bibliography generator - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2019/10/reference-management.png)
+**Project:** [ZoteroBib](https://github.com/zotero/zoterobib)
 **Source:** https://www.linuxlinks.com/zoterobib-online-bibliography-generator/ · **Karakeep:** `eq937ukk2gubwaocz5hpq4p9`
 
 **In short:** ZoteroBib is the Zotero team's browser-based bibliography generator for one-off reference lists, with no account needed. I would say it is tidy for student essays, but it is not something I would run.
@@ -848,6 +849,7 @@ I would say the useful part is the vocabulary. It gives a name to the thing you 
 
 ## 43. Rasa - conversational AI assistant development framework - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2019/10/nlp-natural-language-processing-cognitive-computing-technology-concept.jpg)
+**Project:** [Rasa](https://github.com/RasaHQ/rasa)
 **Source:** https://www.linuxlinks.com/rasa-conversational-ai-assistant-development-framework/ · **Karakeep:** `octcnitbmjwmi90nk0jvuzoz`
 
 **In short:** Rasa is an open source Python framework for building conversational assistants with NLU and dialogue management. I would say it is capable, but it has no slot in my projects.
