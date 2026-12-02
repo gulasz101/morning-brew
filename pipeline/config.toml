@@ -2,9 +2,12 @@
 # No secrets here. Every credential comes from the environment.
 
 [writer]
-# The owner picked this blind on 2026-10-29 (GUL-520, set-2). It is a reasoning model, so
-# it needs the answer room and the shorter input window in [writer.limits."beam-free-go"].
-model = "beam-free-go"
+# Swapped to glm-5.3-flash-ollama by the owner on 2026-12-02 (GUL-2560): opencode.ai's Go
+# endpoint retired `beam-free`, so the old writer answered HTTP 410 on every item and the
+# 2026-12-01 edition produced nothing. glm-5.3-flash reasons before it writes, so it needs
+# the same treatment beam-free-go had: the answer room and shorter input window in
+# [writer.limits."glm-5.3-flash-ollama"].
+model = "glm-5.3-flash-ollama"
 base_url = "https://llm.voitech.dev/v1"
 api_key_env = "BREW_LLM_API_KEY"
 parallel = 4
@@ -30,6 +33,21 @@ max_tokens = 2000
 max_tokens = 8000
 article_chars = 10000
 transcript_chars = 14000
+
+[writer.limits."glm-5.3-flash-ollama"]
+# Measured 2026-12-02 (GUL-2560). At the 2000 default every smoke-test item died on
+# finish_reason=length with no content; at 9000 with a 6000-char article window half still
+# burned the whole budget on hidden reasoning (finish_reason=length, content=0).
+# The knob that fixes it is `reasoning_effort: low`, measured on a real 15.7k-char item
+# prompt: 3.0 s / 548 output tokens / 2152 chars of content and finish_reason=stop, against
+# 29.6 s and a 9000-token near-miss without it. Reasoning was eating the answer, not the
+# model lacking capability. With reasoning damped the full input window is affordable again.
+max_tokens = 8000
+article_chars = 10000
+transcript_chars = 14000
+
+[writer.limits."glm-5.3-flash-ollama".extra_body]
+reasoning_effort = "low"
 
 [karakeep]
 api_key_env = "KARAKEEP_API_KEY"

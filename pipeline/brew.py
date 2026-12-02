@@ -373,6 +373,9 @@ def model_limits(cfg: dict, model: str) -> dict:
     override. The window exists because Cloudflare cuts a call at 100 s: a model that
     thinks for a minute before it writes cannot also chew a 26k-character transcript
     (see README, "The 100 s edge").
+
+    An `extra_body` table in the same block is passed through to the request unchanged
+    (a provider knob such as `reasoning_effort`); it is the one non-numeric member.
     """
     writer_cfg = cfg.get("writer") or {}
     limits = writer_cfg.get("limits") or {}
@@ -383,7 +386,10 @@ def model_limits(cfg: dict, model: str) -> dict:
     }
     out.update(limits.get("default") or {})
     out.update(limits.get(model) or {})
-    return {k: int(v) for k, v in out.items()}
+    raw_extra = out.pop("extra_body", None)
+    nums: dict[str, object] = {k: int(v) for k, v in out.items()}
+    nums["extra_body"] = dict(raw_extra) if isinstance(raw_extra, dict) else {}
+    return nums
 
 
 def clip(text: str, limit: int) -> str:
@@ -474,7 +480,8 @@ def main(argv: list[str] | None = None) -> int:
     project_pass = bool(cfg["writer"].get("project_pass", False))
     limits = model_limits(cfg, model)
     writer = Writer(model, cfg["writer"]["base_url"], api_key,
-                    timeout=int(cfg["writer"].get("timeout_sec", 0)) or None)
+                    timeout=int(cfg["writer"].get("timeout_sec", 0)) or None,
+                    extra=limits.get("extra_body"))
 
     a_chars = limits["article_chars"]
     t_chars = limits["transcript_chars"]

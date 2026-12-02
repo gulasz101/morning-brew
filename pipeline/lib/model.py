@@ -79,10 +79,14 @@ def _budget_note(body: dict) -> str:
 
 class Writer:
     def __init__(self, model: str, base_url: str, api_key: str,
-                 timeout: int | None = None):
+                 timeout: int | None = None, extra: dict | None = None):
         self.model = model
         self.base_url = base_url.rstrip("/")
         self.api_key = api_key
+        # Provider knobs from `[writer.limits."<model>"] extra_body` (e.g. reasoning_effort).
+        # Never allowed to replace the fields this pipeline owns.
+        self.extra = {k: v for k, v in (extra or {}).items()
+                      if k not in ("model", "messages", "max_tokens", "response_format")}
         # Never wait past the edge: a 524 is a hang with a nicer error page.
         self.timeout = int(timeout or (EDGE_TIMEOUT_SEC - EDGE_MARGIN_SEC))
 
@@ -97,6 +101,7 @@ class Writer:
             "max_tokens": max_tokens,
             "response_format": {"type": "json_object"},
         }
+        payload.update(self.extra)
         req = urllib.request.Request(
             f"{self.base_url}/chat/completions",
             data=json.dumps(payload).encode(),
