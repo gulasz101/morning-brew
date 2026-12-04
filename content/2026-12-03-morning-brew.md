@@ -818,6 +818,7 @@ I would say the honest verdict is that nothing here beats Postgres for my use. M
 
 ## 36. Lean-TUI - interactive proof visualisation - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2021/09/Free-Proof-Assistant-Software.jpg)
+**Project:** [Lean-TUI](https://codeberg.org/wvhulle/lean-tui)
 **Source:** https://www.linuxlinks.com/lean-tui-interactive-proof-visualisation/ · **Karakeep:** `p9ephpjwfm4nhaa39odbopru`
 
 **In short:** Lean-TUI is a Rust terminal interface that visualises Lean theorem proofs as graphs instead of text, made by Willem Vanhulle under MIT. It looks like a nice bit of work, but I have nothing at home that touches formal proofs.
@@ -880,6 +881,7 @@ So yeah, that's that.
 
 ## 39. Running macOS app windows on Windows, WSL-style, by Open-source Projects
 ![](https://opengraph.githubassets.com/1/mxhm11cr/wsm)
+**Project:** [WSM](https://github.com/mxhm11cr/wsm)
 **Source:** https://www.opensourceprojects.dev/post/wsm · **Karakeep:** `uvzuglb1aadbkx9kpu2tfbi8`
 
 **In short:** WSM (Windows Subsystem for macOS) version 0.2.1 shows Mac app windows on a Windows desktop via a virtualized macOS runtime, with per-app windows and a shared clipboard. Initial feedback is that it is a clever copy of the WSL idea, but it is early and wonky, and for me it is not worth it because I have no Windows daily driver.
