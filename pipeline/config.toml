@@ -2,12 +2,14 @@
 # No secrets here. Every credential comes from the environment.
 
 [writer]
-# Swapped to glm-5.3-flash-ollama by the owner on 2026-12-02 (GUL-2560): opencode.ai's Go
-# endpoint retired `beam-free`, so the old writer answered HTTP 410 on every item and the
-# 2026-12-01 edition produced nothing. glm-5.3-flash reasons before it writes, so it needs
-# the same treatment beam-free-go had: the answer room and shorter input window in
-# [writer.limits."glm-5.3-flash-ollama"].
-model = "glm-5.3-flash-ollama"
+# Repinned to beam-contributor-go by the owner on 2026-12-06 (GUL-2863). The previous
+# writer, glm-5.3-flash-ollama (GUL-2560), sits on ollama.com's account and that account
+# hit its weekly 429 wall twice, dropping all 49 items of the 4 Dec (GUL-2648) and 5 Dec
+# (GUL-2761) editions. beam-contributor-go rides the OpenCode Go subscription instead, and
+# glm-5.3-flash-ollama is now its fallback, so one vendor's wall cannot take the edition.
+# It reasons before it writes, same as beam-free-go did, so it needs the answer room and
+# shorter input window in [writer.limits."beam-contributor-go"].
+model = "beam-contributor-go"
 base_url = "https://llm.voitech.dev/v1"
 api_key_env = "BREW_LLM_API_KEY"
 parallel = 4
@@ -33,6 +35,21 @@ max_tokens = 2000
 max_tokens = 8000
 article_chars = 10000
 transcript_chars = 14000
+
+[writer.limits."beam-contributor-go"]
+# Measured 2026-12-06 (GUL-2863) on the 2026-12-03 replay (54 items):
+# - at the 2000 default it burns the whole budget on hidden reasoning: 2 of 3 items died on
+#   finish_reason=length with completion_tokens=2000, 1999 of them reasoning, no answer.
+# - 8000 without reasoning_effort: 8 items in 125.1 s, 2 retried, 0 dropped.
+# - 8000 + reasoning_effort=low: 8 items in 43.6 s, 2 retried, 0 dropped; full day 50 items
+#   written in 227 s, 4 dropped (7.4%) because it overshoots key_points (7-8, limit 6) or
+#   writes 78-word details (minimum 80). The retries recover most of them.
+max_tokens = 8000
+article_chars = 10000
+transcript_chars = 14000
+
+[writer.limits."beam-contributor-go".extra_body]
+reasoning_effort = "low"
 
 [writer.limits."glm-5.3-flash-ollama"]
 # Measured 2026-12-02 (GUL-2560). At the 2000 default every smoke-test item died on
