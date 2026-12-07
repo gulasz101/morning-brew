@@ -111,6 +111,7 @@ It is new and rough: no token cost published, so measure before scaling, and the
 
 ## 6. gperftools - memory allocator and performance profiling tools - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2025/08/002-process.png)
+**Project:** [gperftools](https://github.com/gperftools/gperftools)
 **Source:** https://www.linuxlinks.com/gperftools-memory-allocator-performance-profiling-tools/ · **Karakeep:** `ondoc54af1nrui8vb9ysf4fq`
 
 **In short:** gperftools is the old Google Performance Tools repackaged as open source C++ allocator and profiler. I would say it is only useful if you are profiling native C++ code.
@@ -338,6 +339,11 @@ It also pulls extra metadata from GitHub, GitLab, Gitea, Forgejo and Bitbucket, 
 
 ## 17. 29 Useful Free and Open Source Git Storage and Security Tools - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2020/01/Git-Clients.jpg)
+**Projects:**
+- [SOPS](https://github.com/getsops/sops): Simple and flexible tool for managing secrets
+- [git-secrets](https://github.com/awslabs/git-secrets): Prevents you from committing secrets and credentials into git repositories
+- [git-cliff](https://github.com/orhun/git-cliff): A highly customizable Changelog Generator that follows Conventional Commit specifications ⛰️
+- [git-repair](https://git-repair.branchable.com/): Git-repair
 **Source:** https://www.linuxlinks.com/useful-free-open-source-git-storage-security/ · **Karakeep:** `iim107d1o1xk5xvt1yzukag5`
 
 **In short:** A LinuxLinks roundup of 29 free Git storage and security tools, from SOPS and git-secrets to git-repair and git-cliff. SOPS is already in my stack; git-secrets is the one I would actually add.
@@ -439,6 +445,7 @@ The honest caveat is in the README itself. The screenshots use mock API data and
 
 ## 22. Open source Android music player, no data collection, still in beta, by Open-source Projects
 ![](https://opengraph.githubassets.com/1/realidkroo/mochy-music)
+**Project:** [Mochy Music](https://github.com/realidkroo/mochy-music)
 **Source:** https://www.opensourceprojects.dev/post/mochy-music · **Karakeep:** `t0ul7dj9nxl3mvok1vhscyvi`
 
 **In short:** Mochy Music is an open-source Android player with no data collection, still in beta. I would say it's worth watching if you play your own files, but it is not a homelab fit.
@@ -597,6 +604,7 @@ The 2.0 work separates backend and frontend while keeping them in one repository
 
 ## 30. Horilla CRM - customer relationship management software - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2019/03/crm-customer-relationship-management-business-sales-marketing-system-concept2.jpg)
+**Project:** [Horilla CRM](https://github.com/horilla/horilla-crm)
 **Source:** https://www.linuxlinks.com/horilla-crm-customer-relationship-management-software/ · **Karakeep:** `ockp8um8dihwrfbe5j4mcyep`
 
 **In short:** Horilla CRM is an open source customer relationship management web app in Python, and I would say it is not worth it for my projects.
