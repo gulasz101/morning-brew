@@ -9,7 +9,8 @@ Checks, in order:
   4  blog frontmatter carries `slug: <date>-morning-brew`
   5  at least 3 numbered sections, strictly 1..N, no duplicates
   6  every Karakeep doc id in the body exists in the day's manifest
-  7  tag budget: at most 14 tags on the post, at most 600 unique corpus tags
+  7  tag budget: at most 14 tags on the post, at most 12 of them brand new to the
+     corpus; the corpus total itself is a soft ceiling (warning, never a failure)
   8  every roundup item carries a `**Projects:**` block with at least 2 links
   9  every item carries `**Source:**` and `**Karakeep:**`
  10  live page answers 200 (skipped with --pre-push or --dry-run)
@@ -40,7 +41,13 @@ UA = (
 MIN_BYTES = 2000
 MIN_SECTIONS = 3
 MAX_TAGS_PER_POST = 14
-MAX_TAGS_CORPUS = 600
+# Sprawl happens per edition, not in the aggregate: the corpus only ever grows, so a
+# fixed global ceiling is a wall that is crossed once and never comes back under.
+# Measured over the 60 editions to 2026-12-06: mean 6.3 brand-new tags per edition,
+# max 14 (2026-11-21). 13+ new of 14 means the writer ignored the whole vocabulary.
+MAX_NEW_TAGS_PER_EDITION = 12
+WARN_NEW_TAGS_PER_EDITION = 12
+MAX_TAGS_CORPUS_SOFT = 900
 
 
 def sections(body: str) -> list[str]:
@@ -58,14 +65,57 @@ def tag_line(text: str) -> list[str]:
     return [t.strip() for t in m.group(1).split(",") if t.strip()]
 
 
-def corpus_tags(content_dir: Path) -> set[str]:
+def corpus_tags(content_dir: Path, exclude: str | None = None) -> set[str]:
+    """Union of the `tags:` lines of every post in the corpus, minus `exclude` (a file name).
+
+    Excluding the day's own post is what makes the budget per edition: the question is
+    "did this edition reuse the vocabulary?", not "is the vocabulary small?".
+    """
     out: set[str] = set()
     for path in content_dir.glob("*.md"):
+        if exclude and path.name == exclude:
+            continue
         try:
             out.update(tag_line(path.read_text()))
         except OSError:
             continue
     return out
+
+
+def tag_budget(
+    tags: list[str], content_dir: Path, exclude: str | None = None
+) -> tuple[list[str], list[str], dict[str, int]]:
+    """Tag guard: per-post cap, per-edition new-tag cap, soft corpus ceiling.
+
+    Returns (problems, warnings, stats). Only the first two can fail the gate; the corpus
+    total is reported and warned about, because a wall the corpus can only grow past is a
+    guard that is red forever — which teaches everyone to read past FAIL.
+    """
+    problems: list[str] = []
+    warnings: list[str] = []
+    if len(tags) > MAX_TAGS_PER_POST:
+        problems.append(f"{len(tags)} tags on the post, the budget is {MAX_TAGS_PER_POST}")
+
+    vocab = corpus_tags(content_dir, exclude)
+    fresh = [t for t in tags if t not in vocab]
+    total = len(vocab) + len(fresh)
+
+    if len(fresh) > MAX_NEW_TAGS_PER_EDITION:
+        problems.append(
+            f"this edition introduces {len(fresh)} brand-new tags, the budget is "
+            f"{MAX_NEW_TAGS_PER_EDITION}: {', '.join(fresh[:6])}"
+        )
+    elif len(fresh) >= WARN_NEW_TAGS_PER_EDITION:
+        warnings.append(
+            f"this edition introduces {len(fresh)} brand-new tags, right at the "
+            f"budget of {MAX_NEW_TAGS_PER_EDITION}: {', '.join(fresh[:6])}"
+        )
+    if total > MAX_TAGS_CORPUS_SOFT:
+        warnings.append(
+            f"corpus vocabulary is {total} tags, past the soft ceiling of "
+            f"{MAX_TAGS_CORPUS_SOFT} — prune tags, do not just raise the number"
+        )
+    return problems, warnings, {"tags": len(tags), "new": len(fresh), "corpus": total}
 
 
 FIT_BLOCK_RE = re.compile(r"\*\*For my projects:\*\*(.*?)(?=\n\n|\Z)", re.S)
@@ -184,11 +234,9 @@ def main(argv: list[str] | None = None) -> int:
             problems.append(f"Karakeep ids not in the day's manifest: {bogus}")
 
     tags = tag_line(btext)
-    if len(tags) > MAX_TAGS_PER_POST:
-        problems.append(f"{len(tags)} tags on the post, the budget is {MAX_TAGS_PER_POST}")
-    vocab = corpus_tags(blog / "content")
-    if len(vocab) > MAX_TAGS_CORPUS:
-        problems.append(f"corpus vocabulary is {len(vocab)} tags, the budget is {MAX_TAGS_CORPUS}")
+    tag_problems, tag_warnings, tag_stats = tag_budget(tags, blog / "content", f"{slug}.md")
+    problems.extend(tag_problems)
+    warnings.extend(tag_warnings)
 
     item_problems, _ = check_item_blocks(vbody)
     problems.extend(item_problems)
@@ -221,14 +269,17 @@ def main(argv: list[str] | None = None) -> int:
         "warnings": warnings,
         "url": url,
         "sections": len(nums),
-        "tags": len(tags),
+        "tags": tag_stats["tags"],
+        "new_tags": tag_stats["new"],
+        "corpus_tags": tag_stats["corpus"],
         "fits": fits,
     }
     if args.json:
         print(json.dumps(result, indent=2))
     else:
         print(f"gate {args.day}: {'PASS' if result['ok'] else 'FAIL'} "
-              f"({result['sections']} sections, {result['tags']} tags)")
+              f"({result['sections']} sections, {result['tags']} tags, "
+              f"{result['new_tags']} new, corpus {result['corpus_tags']})")
         for w in warnings:
             print(f"  warning: {w}")
         for p in problems:

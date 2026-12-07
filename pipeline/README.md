@@ -40,6 +40,14 @@ is missing, and they have no literal fallbacks.
   not just the stack rules.
 - `gate.py` — the ported deliverable gate with a size guard on the Hermes skill. It also
   prints the project fit counts per post: report only, never a failing check.
+  Check 7 is the tag guard, and it reads `(N sections, 14 tags, K new, corpus C)`: it fails
+  at more than 14 tags on the post or more than 12 of them brand new to the corpus
+  (`MAX_NEW_TAGS_PER_EDITION`), warns at exactly 12 new, and only warns when the corpus
+  vocabulary passes 900 (`MAX_TAGS_CORPUS_SOFT`). The corpus count is never a hard limit —
+  it only grows, so a fixed ceiling is a wall the corpus crosses once and never comes back
+  under, and a permanently red gate teaches everyone to read past `FAIL`. A red tag guard is
+  a tag-line job before the push: reuse vocabulary already in `content/`, never trim a
+  published post's `tags:` line and never rerun the day to clear it.
 - `fit_report.py` — `uv run pipeline/fit_report.py --last 10` counts direct, conditional and
   no-fit lines per post, the number to watch after a prompt or inventory change.
 - `report.json` — written into the run dir and updated as items finish.
