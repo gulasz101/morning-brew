@@ -106,7 +106,8 @@ def test_guard_item_records_a_crash_and_a_success(tmp_path):
 def test_model_limits_come_from_the_config():
     cfg = load_config()
     default = brew.model_limits(cfg, "deepseek-v4.1-flash-ollama")
-    assert default == {"max_tokens": 2000, "article_chars": 14000, "transcript_chars": 26000}
+    assert default == {"max_tokens": 2000, "article_chars": 14000, "transcript_chars": 26000,
+                       "extra_body": {}}
     reasoning = brew.model_limits(cfg, "beam-free-go")
     # The exact cap is a tuning knob (GUL-528 measured 8000): assert the shape, not the number.
     assert reasoning["max_tokens"] > default["max_tokens"]
