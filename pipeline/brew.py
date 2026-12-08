@@ -38,6 +38,7 @@ from lib import links as linklib  # noqa: E402
 from lib import publish  # noqa: E402
 from lib.config import ConfigError, expand, load_config, require_env  # noqa: E402
 from lib.model import ModelError, Writer, extract_json  # noqa: E402
+from plumbing import tags as taglib  # noqa: E402
 
 PROMPTS = HERE / "prompts"
 TZ = ZoneInfo("Europe/Warsaw")
@@ -596,7 +597,12 @@ def main(argv: list[str] | None = None) -> int:
     for t in raw_tags:
         if t not in tags:
             tags.append(t)
-    tags = tags[:14]
+    # The tag budget is not decided here: plumbing/tags.py owns the policy (a tag earns a
+    # page only when >= 2 posts use it, max 14 per post). The raw union used to be cut at
+    # 14 and every day's one-off tags grew the corpus vocabulary past the gate's budget
+    # (GUL-2983). Exclude today's own post so its tags don't inflate their own count.
+    freq, _ = taglib.corpus_freq(blog / "content", exclude=f"{day}-morning-brew.md")
+    tags = taglib.cap_tags(tags, freq)
 
     intro_items = len(done)
     intro = (

@@ -1,7 +1,7 @@
 ---
 date: 2026-09-03
 slug: 2026-09-03-morning-brew
-tags: karakeep, digest, YouTube, Linux, open source, CLI, GUI, Roundup, networking, astronomy, speech recognition, bookmark manager, VPN, distro
+tags: karakeep, digest, Linux, open source, CLI, GUI, Roundup, networking
 ---
 
 # Morning Brew — 2026-09-03

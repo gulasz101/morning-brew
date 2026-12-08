@@ -1,7 +1,7 @@
 ---
 date: 2026-11-13
 slug: 2026-11-13-morning-brew
-tags: Open Source Software, TideMail, Go Programming Language, IMAP SMTP, Terminal Email Client, selfhosted, Git, Source Code Management, Open Source, opensource, open-source, Java, Self-Hosted, PostgreSQL
+tags: Open Source Software, selfhosted, Git, Open Source, opensource, open-source, Java, Self-Hosted, PostgreSQL
 ---
 
 Morning Brew for 2026-11-13: 7 items written from 7 hoarded bookmarks and feeds, 0 dropped after a failed retry.

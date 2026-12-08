@@ -1,7 +1,7 @@
 ---
 date: 2026-12-04
 slug: 2026-12-04-morning-brew
-tags: Practice Questions, Networking, Cisco Certification, Boson ExSim-Max, CCNA, Linux, Offline Documentation, Terminal Tools, Documentation Search, Wikiman, AI Code Review, Software Patching, Security Vulnerabilities, Server Security
+tags: Networking, Linux
 ---
 
 Morning Brew for 2026-12-04: 45 items written from 49 hoarded bookmarks and feeds, 4 dropped after a failed retry.

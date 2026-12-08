@@ -1,5 +1,5 @@
 ---
-tags: Artificial Intelligence, Backend Development, Browser Automation, C# Programming, C++ Programming, Career Development, Coding Tools, Command Line Tools, Computer Hardware, Computer Vision, Computing, Content Creation, Cybersecurity, DIY Projects
+tags: Artificial Intelligence, Backend Development, Browser Automation, C++ Programming, Career Development, Coding Tools, Command Line Tools, Computer Hardware, Computer Vision, Computing, Content Creation, Cybersecurity, DIY Projects
 date: 2026-08-21
 slug: 2026-08-21-morning-brew
 ---

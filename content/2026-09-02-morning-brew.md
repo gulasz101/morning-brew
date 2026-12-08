@@ -1,7 +1,7 @@
 ---
 date: 2026-09-02
 slug: 2026-09-02-morning-brew
-tags: Apps, Arch, CLI, Desktop, Distro, Documents, GNOME, GTK+, GUI, Gaming, Go, Graphics, Internet, JavaScript
+tags: Apps, Arch, CLI, Distro, Documents, GNOME, GTK+, GUI, Gaming, Go, Graphics, Internet, JavaScript
 ---
 
 # Morning Brew — 2026-09-02

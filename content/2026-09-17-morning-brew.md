@@ -1,7 +1,7 @@
 ---
 date: 2026-09-17
 slug: 2026-09-17-morning-brew
-tags: Open Source Software, Electronic Design Automation, Hardware Description Language, Verilog, Chemistry, Data Visualization, Periodic Table, 3D Modeling, Open Source, Graphic Design, Vector Graphics, Cloud Computing, Software Development, Elixir
+tags: Open Source Software, Data Visualization, 3D Modeling, Open Source, Graphic Design, Cloud Computing, Software Development
 ---
 
 # Morning Brew — 2026-09-17

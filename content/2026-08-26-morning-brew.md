@@ -1,7 +1,7 @@
 ---
 date: 2026-08-26
 slug: 2026-08-26-morning-brew
-tags: AI Agents, AI Models, Artificial Intelligence, Cloudflare, Command Line Interface, Computer Hardware, Computing, Design Systems, Developer Tools, Frontend Development, Generative AI, GitHub Copilot, Hardware, Hardware Optimization
+tags: AI Agents, AI Models, Artificial Intelligence, Cloudflare, Command Line Interface, Computer Hardware, Computing, Developer Tools, Frontend Development
 ---
 
 # Morning Brew — 2026-08-26

@@ -1,7 +1,7 @@
 ---
 date: 2026-08-23
 slug: 2026-08-23-morning-brew
-tags: Artificial Intelligence, Cloud Computing, DevOps, AWS, Software Development, Racing Games, Video Games, Retro Gaming, AI Agents, Machine Learning, Open Source Software, Version Control, Scalability, Object Storage
+tags: Artificial Intelligence, Cloud Computing, DevOps, AWS, Software Development, Video Games, Retro Gaming, AI Agents, Machine Learning, Open Source Software, Version Control, Scalability
 ---
 
 # Morning Brew — 2026-08-23

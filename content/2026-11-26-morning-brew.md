@@ -1,7 +1,7 @@
 ---
 date: 2026-11-26
 slug: 2026-11-26-morning-brew
-tags: TUI, Shelly Package Manager, Package Management, Arch Linux, Mouse Support, Music Technology, Granular Synthesis, Grain Brick OS, Open Source Hardware, Handheld Synth, Open Source Software, Finding Aids, Collection Management, ArchivesSpace
+tags: Arch Linux, Music Technology, Open Source Software
 ---
 
 Morning Brew for 2026-11-26: 38 items written from 41 hoarded bookmarks and feeds, 3 dropped after a failed retry.

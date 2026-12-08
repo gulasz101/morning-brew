@@ -1,7 +1,7 @@
 ---
 date: 2026-09-18
 slug: 2026-09-18-morning-brew
-tags: Machine Learning, Artificial Intelligence, Technology, AI Models, Linux, Open Source Software, Digital Forensics, Incident Response, Concurrency, Software Development, TypeScript, Automation, Bash Scripting, Cybersecurity
+tags: Machine Learning, Artificial Intelligence, Technology, AI Models, Linux, Open Source Software, Digital Forensics, Software Development, TypeScript, Automation, Bash Scripting, Cybersecurity
 ---
 
 # Morning Brew — 2026-09-18

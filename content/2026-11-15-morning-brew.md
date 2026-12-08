@@ -1,7 +1,7 @@
 ---
 date: 2026-11-15
 slug: 2026-11-15-morning-brew
-tags: Transportation, United States, FAA, Aviation, APIFlask, OpenAPI, REST APIs, Web Frameworks, Python, Open Source Software, LibSQL, SQLite, Database Engine, Relational Database
+tags: Web Frameworks, Python, Open Source Software, Relational Database
 ---
 
 Morning Brew for 2026-11-15: 31 items written from 32 hoarded bookmarks and feeds, 1 dropped after a failed retry.

@@ -1,7 +1,7 @@
 ---
 date: 2026-11-20
 slug: 2026-11-20-morning-brew
-tags: GNAT Studio, SPARK, Formal Verification, Integrated Development Environment, Ada, Financial Research, Presentation Generation, Hebbia, GPT-6 Astra, AI Citations, Linux, Snooze, Job Scheduling, Cron Alternative
+tags: Integrated Development Environment, Linux
 ---
 
 Morning Brew for 2026-11-20: 13 items written from 13 hoarded bookmarks and feeds, 0 dropped after a failed retry.

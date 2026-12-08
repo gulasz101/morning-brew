@@ -1,7 +1,7 @@
 ---
 date: 2026-08-20
 slug: 2026-08-20-morning-brew
-tags: AI Agents, App Development, Artificial Intelligence, Automation, Business Strategy, Career Advice, Career Development, Chatbots, Claude AI, Cloud Computing, Containerization, Continuous Integration, Cybersecurity, DIY Projects
+tags: AI Agents, App Development, Artificial Intelligence, Automation, Career Advice, Career Development, Chatbots, Claude AI, Cloud Computing, Containerization, Cybersecurity, DIY Projects
 ---
 
 # Morning Brew — 2026-08-20

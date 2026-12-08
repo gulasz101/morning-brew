@@ -1,7 +1,7 @@
 ---
 date: 2026-10-22
 slug: 2026-10-22-morning-brew
-tags: Linux, Open Source Software, File Systems, Storage Management, Disk Partitioning, Software Engineering, Machine Learning, Artificial Intelligence, Programming, VoIP, Linux Distribution, Unified Communications, Telephony, Asterisk
+tags: Linux, Open Source Software, Software Engineering, Machine Learning, Artificial Intelligence, Programming, Linux Distribution
 ---
 
 Morning Brew for 2026-10-22: 50 items written from 51 hoarded bookmarks and feeds, 1 dropped after a failed retry.

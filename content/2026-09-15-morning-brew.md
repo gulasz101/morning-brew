@@ -1,7 +1,7 @@
 ---
 date: 2026-09-15
 slug: 2026-09-15-morning-brew
-tags: Open Source Software, Programming Languages, Hardware Design, SystemVerilog, Software Development Tools, Cybersecurity, Cyber Threat Intelligence, Digital Forensics, Desktop Applications, Graphical User Interface, Data Hashing, Machine Learning, Large Language Models, Natural Language Processing
+tags: Open Source Software, Cybersecurity, Cyber Threat Intelligence, Digital Forensics, Desktop Applications, Data Hashing, Machine Learning, Large Language Models, Natural Language Processing
 ---
 
 # Morning Brew — 2026-09-15

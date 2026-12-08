@@ -1,7 +1,7 @@
 ---
 date: 2026-11-17
 slug: 2026-11-17-morning-brew
-tags: Django, Open Source Software, Web Frameworks, Web Development, Python, Hierarchical Outlining, Note Taking, Outliner, Vala, Task Management, Dropbox, File Synchronization, Git Ignore, Command Line Tool
+tags: Django, Open Source Software, Web Frameworks, Web Development, Python, Note Taking
 ---
 
 Morning Brew for 2026-11-17: 47 items written from 50 hoarded bookmarks and feeds, 3 dropped after a failed retry.

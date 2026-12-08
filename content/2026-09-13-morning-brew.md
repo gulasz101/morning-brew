@@ -1,7 +1,7 @@
 ---
 date: 2026-09-13
 slug: 2026-09-13-morning-brew
-tags: Cybersecurity, Web Security, Cloudflare, Internet Technology, Open Source Software, Command Line Tools, Docker, Data Hashing, Software Development, Scala, Linting, Kubernetes, GitOps, Entertainment
+tags: Cybersecurity, Web Security, Cloudflare, Internet Technology, Open Source Software, Command Line Tools, Docker, Data Hashing, Software Development, Kubernetes, Entertainment
 ---
 
 # Morning Brew — 2026-09-13

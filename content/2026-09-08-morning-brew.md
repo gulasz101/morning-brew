@@ -1,7 +1,7 @@
 ---
 date: 2026-09-08
 slug: 2026-09-08-morning-brew
-tags: Apps, Arch, C, C++, CAPTCHA, CLI, Debian, Desktops, Distro, Distros, Education, GNOME, GUI, Git
+tags: Apps, Arch, C, C++, CAPTCHA, CLI, Debian, Distro, Distros, Education, GNOME, GUI, Git
 ---
 
 # Morning Brew — 2026-09-08

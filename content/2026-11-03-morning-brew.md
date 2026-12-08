@@ -1,7 +1,7 @@
 ---
 date: 2026-11-03
 slug: 2026-11-03-morning-brew
-tags: Machine Learning, Artificial Intelligence, AI Safety, Technology, Open Source Software, Desktop Applications, Photography Tools, Linux Software, Image Gallery, Large Language Models, OpenAI, Linux, 3D Modeling, Software Tools
+tags: Machine Learning, Artificial Intelligence, AI Safety, Technology, Open Source Software, Desktop Applications, Linux Software, Large Language Models, OpenAI, Linux, 3D Modeling, Software Tools
 ---
 
 Morning Brew for 2026-11-03: 16 items written from 44 hoarded bookmarks and feeds, 28 dropped after a failed retry.

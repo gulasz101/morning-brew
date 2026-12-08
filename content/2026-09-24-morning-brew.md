@@ -1,7 +1,7 @@
 ---
 date: 2026-09-24
 slug: 2026-09-24-morning-brew
-tags: Web Applications, Open Source Software, Robotics, Data Visualization, Robot Operating System, Databases, Programming, Cloud Computing, AWS, Go Programming, Terminal User Interface, JSON, Log Analysis, Code Formatting
+tags: Web Applications, Open Source Software, Data Visualization, Programming, Cloud Computing, AWS, Terminal User Interface, JSON, Log Analysis, Code Formatting
 ---
 
 # Morning Brew — 2026-09-24

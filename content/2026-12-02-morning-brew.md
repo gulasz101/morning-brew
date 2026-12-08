@@ -1,7 +1,7 @@
 ---
 date: 2026-12-02
 slug: 2026-12-02-morning-brew
-tags: Salesforce, ChatGPT Plugins, Enterprise Workflows, OpenAI, AI Agents, Metadata, Ant Renamer Qt, Batch File Renaming, File Management, Regular Expressions, High Availability, IPVS, VRRP, Keepalived
+tags: OpenAI, AI Agents, File Management, High Availability
 ---
 
 Morning Brew for 2026-12-02: 50 items written from 52 hoarded bookmarks and feeds, 2 dropped after a failed retry.

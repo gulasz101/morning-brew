@@ -1,7 +1,7 @@
 ---
 date: 2026-09-07
 slug: 2026-09-07-morning-brew
-tags: 3D graphics, 9to5Linux roundup, Apple, Apps, Arch Linux, CLI, Distro, Documents, Fedora, GTK+, GUI, Graphics, Internet, JavaScript
+tags: 3D graphics, 9to5Linux roundup, Apple, Apps, Arch Linux, CLI, Distro, Documents, GTK+, GUI, Graphics, Internet, JavaScript
 ---
 
 # Morning Brew — 2026-09-07

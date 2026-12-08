@@ -1,7 +1,7 @@
 ---
 date: 2026-11-10
 slug: 2026-11-10-morning-brew
-tags: Linux, selfhosted, Open Source Software, Image Management, Photo Gallery, Self-Hosted
+tags: Linux, selfhosted, Open Source Software, Self-Hosted
 ---
 
 Morning Brew for 2026-11-10: 53 items written from 56 hoarded bookmarks and feeds, 3 dropped after a failed retry.

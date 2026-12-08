@@ -1,7 +1,7 @@
 ---
 date: 2026-11-30
 slug: 2026-11-30-morning-brew
-tags: Bibtexbrowser, Open Source Software, BibTeX, Bibliography Management, Web Publishing, Human Control, AI Governance, Capability Thresholds, AI Safety, Superintelligence, Steam Deck, SteamOS, Linux Desktop Customization, KDE Plasma
+tags: Open Source Software, AI Safety, KDE Plasma
 ---
 
 Morning Brew for 2026-11-30: 46 items written from 52 hoarded bookmarks and feeds, 6 dropped after a failed retry.

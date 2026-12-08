@@ -1,7 +1,7 @@
 ---
 date: 2026-10-30
 slug: 2026-10-30-morning-brew
-tags: Reverse Engineering, Programming Tools, Software Development, Technology, Web Applications, Open Source Software, Data Visualization, Genealogy, Family History, Software Engineering, Web Development, Programming Concepts, Explainer Video, Data Management
+tags: Reverse Engineering, Software Development, Technology, Web Applications, Open Source Software, Data Visualization, Software Engineering, Web Development
 ---
 
 Morning Brew for 2026-10-30: 37 items written from 37 hoarded bookmarks and feeds, 0 dropped after a failed retry.

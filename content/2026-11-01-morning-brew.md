@@ -1,7 +1,7 @@
 ---
 date: 2026-11-01
 slug: 2026-11-01-morning-brew
-tags: Cloudflare, Web Security, Internet Technology, Software Engineering, Programming, Database Management, Data Recovery, Digital Audio, Open Source, opensource, open-source, Music Software, Audio Ripping, Open Source Software
+tags: Cloudflare, Web Security, Internet Technology, Software Engineering, Programming, Open Source, opensource, open-source, Open Source Software
 ---
 
 Morning Brew for 2026-11-01: 39 items written from 42 hoarded bookmarks and feeds, 3 dropped after a failed retry.

@@ -1,7 +1,7 @@
 ---
 date: 2026-09-26
 slug: 2026-09-26-morning-brew
-tags: Linux, Operating Systems, Open Source Software, NixOS, Web Applications, OpenStreetMap, Geospatial Data, Software Documentation, Command Line Tools, Animation, Scientific Computing, Reactive Programming, Data Analysis, Homelab
+tags: Linux, Operating Systems, Open Source Software, Web Applications, Command Line Tools, Animation, Scientific Computing, Data Analysis, Homelab
 ---
 
 # Morning Brew — 2026-09-26

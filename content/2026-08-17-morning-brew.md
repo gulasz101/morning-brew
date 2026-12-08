@@ -1,7 +1,7 @@
 ---
 date: 2026-08-17
 slug: 2026-08-17-morning-brew
-tags: Artificial Intelligence, Audio Technology, Cloud Computing, Coding Tools, Computer Hardware, Computing, DIY Projects, GitHub, Graphic Design, Linux Kernel, Operating Systems, Performance Optimization, Product Design, Productivity Software
+tags: Artificial Intelligence, Cloud Computing, Coding Tools, Computer Hardware, Computing, DIY Projects, Graphic Design, Operating Systems, Performance Optimization, Productivity Software
 ---
 # Morning Brew — 2026-08-17
 

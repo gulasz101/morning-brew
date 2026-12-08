@@ -1,5 +1,5 @@
 ---
-tags: Artificial Intelligence, Coding Agents, Command Line Interface, Computer Graphics, Consumer Electronics, Containerization, Data Analysis, Debugging, Docker, Embedded Systems, Entertainment, Game Development, Gaming, Handheld Gaming
+tags: Artificial Intelligence, Coding Agents, Command Line Interface, Computer Graphics, Containerization, Data Analysis, Debugging, Docker, Entertainment, Game Development, Gaming
 date: 2026-08-22
 slug: 2026-08-22-morning-brew
 ---

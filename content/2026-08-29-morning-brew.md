@@ -1,7 +1,7 @@
 ---
 date: 2026-08-29
 slug: 2026-08-29-morning-brew
-tags: 3D Modeling, 3D graphics, AI Agents, Agentic Engineering, Artificial Intelligence, Blender, C++, Claude, Cloud Computing, Containerization, Cryptography, DevOps, Docker, GNOME
+tags: 3D Modeling, 3D graphics, AI Agents, Agentic Engineering, Artificial Intelligence, C++, Claude, Cloud Computing, Containerization, DevOps, Docker, GNOME
 ---
 
 # Morning Brew — 2026-08-29

@@ -1,7 +1,7 @@
 ---
 date: 2026-09-01
 slug: 2026-09-01-morning-brew
-tags: ARM, Apps, Arch Linux, Audacity, C, C++, CLI, Cosmic, Distro, Distros, GUI, Graphics, Internet, JSON
+tags: ARM, Apps, Arch Linux, C, C++, CLI, Distro, Distros, GUI, Graphics, Internet, JSON
 ---
 
 # Morning Brew — 2026-09-01

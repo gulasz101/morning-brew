@@ -1,7 +1,7 @@
 ---
 date: 2026-12-06
 slug: 2026-12-06-morning-brew
-tags: Native PC Ports, Game Emulation, Retro Gaming, Nintendo 64, Dolphin Emulator, Screen Recordings, AI Coding Assistants, Clipy, Video Analysis, Claude Code, Portal 2, Valve, Programming, Code Review
+tags: Retro Gaming, Programming
 ---
 
 Morning Brew for 2026-12-06: 36 items written from 44 hoarded bookmarks and feeds, 8 dropped after a failed retry.

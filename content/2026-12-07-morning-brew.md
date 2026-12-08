@@ -1,7 +1,7 @@
 ---
 date: 2026-12-07
 slug: 2026-12-07-morning-brew
-tags: PHP, Software Rewrite, Taylor Otwell, Laravel, Rust, Raspberry Pi, Suspend To RAM, Raspberry Pi 5, Power Management, Backup Software, Data Replication, ZFS, Zrepl, Snapshot Management
+tags: Rust, Raspberry Pi
 ---
 
 Morning Brew for 2026-12-07: 35 items written from 38 hoarded bookmarks and feeds, 3 dropped after a failed retry.

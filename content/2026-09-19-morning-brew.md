@@ -1,7 +1,7 @@
 ---
 date: 2026-09-19
 slug: 2026-09-19-morning-brew
-tags: Distributed Systems, Scalability, PostgreSQL, Homelab, Artificial Intelligence, Virtualization, Storage Systems, Security, Web Technology, Open Source, Docker, Self-Hosting, Open Source Software, Productivity Tools
+tags: Distributed Systems, Scalability, PostgreSQL, Homelab, Artificial Intelligence, Virtualization, Security, Open Source, Docker, Self-Hosting, Open Source Software, Productivity Tools
 ---
 
 # Morning Brew — 2026-09-19

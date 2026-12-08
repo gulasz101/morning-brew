@@ -1,7 +1,7 @@
 ---
 date: 2026-08-06
 slug: 2026-08-06-morning-brew
-tags: digest,karakeep,privacy
+tags: digest, karakeep
 ---
 # Morning Brew — 2026-08-06
 

@@ -1,7 +1,7 @@
 ---
 date: 2026-11-24
 slug: 2026-11-24-morning-brew
-tags: Headless CMS, JavaScript, Content Management Systems, Open Source, opensource, open-source, Web Development, Claude Models, AI Model Comparison, Model Selection, Large Language Models, Life Sciences, Drug Discovery, Anthropic
+tags: JavaScript, Content Management Systems, Open Source, opensource, open-source, Web Development, Large Language Models, Anthropic
 ---
 
 Morning Brew for 2026-11-24: 49 items written from 49 hoarded bookmarks and feeds, 0 dropped after a failed retry.

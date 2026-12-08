@@ -1,7 +1,7 @@
 ---
 date: 2026-11-06
 slug: 2026-11-06-morning-brew
-tags: selfhosted, Open Source Software, Network Services, Self-Hosted, Uptime Monitoring, Status Pages, Automation, Home Assistant, DIY Projects, Smart Home, IoT, Software Development, TypeScript, API Documentation
+tags: selfhosted, Open Source Software, Self-Hosted, Automation, DIY Projects, Software Development, TypeScript, API Documentation
 ---
 
 Morning Brew for 2026-11-06: 40 items written from 40 hoarded bookmarks and feeds, 0 dropped after a failed retry.

@@ -1,7 +1,7 @@
 ---
 date: 2026-11-04
 slug: 2026-11-04-morning-brew
-tags: Open Source Software, Productivity Tools, Email Client, Terminal Applications, Web Security, Internet Technology, Linux, Desktop Applications, System Monitoring, System Optimization, Productivity, Decision Making, Time Management, Personal Development
+tags: Open Source Software, Productivity Tools, Web Security, Internet Technology, Linux, Desktop Applications, Productivity, Decision Making
 ---
 
 Morning Brew for 2026-11-04: 32 items written from 32 hoarded bookmarks and feeds, 0 dropped after a failed retry.
