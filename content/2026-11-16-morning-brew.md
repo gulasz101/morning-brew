@@ -1,7 +1,7 @@
 ---
 date: 2026-11-16
 slug: 2026-11-16-morning-brew
-tags: Linux, Open Source Software, Video Player, Image Viewer, Vistava, Callgrind, Performance Profiling, Klisi, Streaming Database, SQL, Apache Kafka, RisingWave, Change Data Capture, R Programming
+tags: Linux, Open Source Software, SQL
 ---
 
 Morning Brew for 2026-11-16: 41 items written from 43 hoarded bookmarks and feeds, 2 dropped after a failed retry.

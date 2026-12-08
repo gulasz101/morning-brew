@@ -1,7 +1,7 @@
 ---
 date: 2026-11-02
 slug: 2026-11-02-morning-brew
-tags: Web Search, Mobile Computing, Local LLM, Artificial Intelligence, Large Language Models, Distributed Systems, Kubernetes, Machine Learning, AI Infrastructure, Cybersecurity, Internet Of Things, Military Technology, Retail Industry, Linux
+tags: Mobile Computing, Artificial Intelligence, Large Language Models, Distributed Systems, Kubernetes, Machine Learning, Cybersecurity, Linux
 ---
 
 Morning Brew for 2026-11-02: 40 items written from 40 hoarded bookmarks and feeds, 0 dropped after a failed retry.

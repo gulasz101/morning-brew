@@ -1,7 +1,7 @@
 ---
 date: 2026-09-04
 slug: 2026-09-04-morning-brew
-tags: Apps, C, CLI, Calamares, DNSSEC, Debian, Distro, Distros, Documents, Domain Name Service, FTP, GTK+, GUI, Graphics
+tags: Apps, C, CLI, DNSSEC, Debian, Distro, Distros, Documents, Domain Name Service, FTP, GTK+, GUI, Graphics
 ---
 
 # Morning Brew — 2026-09-04

@@ -1,7 +1,7 @@
 ---
 date: 2026-11-12
 slug: 2026-11-12-morning-brew
-tags: K-Means Clustering, Machine Learning, Meta AI Research, Algorithm Optimization, FAISS, Attestation, Software Supply Chain, OPA Rego, Sigstore, In-Toto, Open Source Software, Distributed Database, MySQL Compatibility, PolarDB-X
+tags: Machine Learning, Open Source Software
 ---
 
 Morning Brew for 2026-11-12: 46 items written from 46 hoarded bookmarks and feeds, 0 dropped after a failed retry.

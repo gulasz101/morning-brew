@@ -1,7 +1,7 @@
 ---
 date: 2026-09-16
 slug: 2026-09-16-morning-brew
-tags: Backend Development, Model Context Protocol, Artificial Intelligence, Web Development, Linux, Raspberry Pi, Mobile Computing, Android, Logistics, Internet Technology, Coding, Software Development, Technology Reviews, Productivity
+tags: Backend Development, Artificial Intelligence, Web Development, Linux, Raspberry Pi, Mobile Computing, Android, Internet Technology, Coding, Software Development, Productivity
 ---
 
 # Morning Brew — 2026-09-16

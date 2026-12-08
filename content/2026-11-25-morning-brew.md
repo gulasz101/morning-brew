@@ -1,7 +1,7 @@
 ---
 date: 2026-11-25
 slug: 2026-11-25-morning-brew
-tags: libcurl, Command Line Tools, URL Manipulation, Trurl, URL Parsing, Homelab, LAN Party, Servers, Cloud Gaming, Craft Beer, Open Source Software, Ripgrep, Desktop Search, Searchmonkey III
+tags: Command Line Tools, Homelab, Servers, Craft Beer, Open Source Software
 ---
 
 Morning Brew for 2026-11-25: 35 items written from 37 hoarded bookmarks and feeds, 2 dropped after a failed retry.

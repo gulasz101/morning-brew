@@ -1,7 +1,7 @@
 ---
 date: 2026-10-23
 slug: 2026-10-23-morning-brew
-tags: Coding Agents, Artificial Intelligence, Open Source, opensource, open-source, Software Development, Integrated Development Environment, Open Source Software, Clipboard Manager, Terminal Interface, Productivity Tools, Investment Research, Stock Market, Finance
+tags: Coding Agents, Artificial Intelligence, Open Source, opensource, open-source, Software Development, Integrated Development Environment, Open Source Software, Productivity Tools, Stock Market
 ---
 
 Morning Brew for 2026-10-23: 51 items written from 53 hoarded bookmarks and feeds, 2 dropped after a failed retry.

@@ -1,7 +1,7 @@
 ---
 date: 2026-09-10
 slug: 2026-09-10-morning-brew
-tags: CLI, Honeypot, Python, Security, network security, security, Go, Internet, networking, Multimedia, Roundup, artificial intelligence, free, machine learning
+tags: CLI, Python, Security, security, Go, Internet, networking, Multimedia, Roundup, free
 ---
 
 # Morning Brew — 2026-09-10

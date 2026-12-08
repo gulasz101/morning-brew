@@ -1,7 +1,7 @@
 ---
 date: 2026-09-09
 slug: 2026-09-09-morning-brew
-tags: CLI, Git, Python, Security, scanner, security, wireless, MPD, Multimedia, Roundup, Web Apps, free, open source, Education
+tags: CLI, Git, Python, Security, security, Multimedia, Roundup, free, open source, Education
 ---
 
 # Morning Brew — 2026-09-09

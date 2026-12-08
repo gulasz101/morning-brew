@@ -1,7 +1,7 @@
 ---
 date: 2026-09-22
 slug: 2026-09-22-morning-brew
-tags: Open Source Software, Thermodynamics, Chemical Engineering, Satellite Navigation, Linux Software, Game Development, Open Source, C++, Graphics Programming, Machine Learning, Programming, Web Development, Artificial Intelligence, Browser Extensions
+tags: Open Source Software, Satellite Navigation, Linux Software, Game Development, Open Source, C++, Machine Learning, Programming, Web Development, Artificial Intelligence, Browser Extensions
 ---
 
 # Morning Brew — 2026-09-22

@@ -1,7 +1,7 @@
 ---
 date: 2026-09-23
 slug: 2026-09-23-morning-brew
-tags: Open Source Software, Software Bill of Materials, Python Programming, Dependency Management, Productivity, Engineering, Linux Distribution, Software Development, Automation, DevOps, Containerization, CAD Software, 3D Modeling, Linux Software
+tags: Open Source Software, Python Programming, Productivity, Engineering, Linux Distribution, Software Development, Automation, DevOps, Containerization, 3D Modeling, Linux Software
 ---
 
 # Morning Brew — 2026-09-23

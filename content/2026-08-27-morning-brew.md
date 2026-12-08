@@ -1,7 +1,7 @@
 ---
 date: 2026-08-27
 slug: 2026-08-27-morning-brew
-tags: API Gateway, Accessibility, Apps, Artificial Intelligence, Astronomy, Audio Editing, Benchmarking, Big Data, Bioinformatics, C, C++, CLI, Cloudflare, Coding
+tags: Apps, Artificial Intelligence, Astronomy, Audio Editing, C, C++, CLI, Cloudflare, Coding
 ---
 
 # Morning Brew — 2026-08-27

@@ -1,7 +1,7 @@
 ---
 date: 2026-10-28
 slug: 2026-10-28-morning-brew
-tags: Operating Systems, GNOME Desktop, Arch Linux, Linux Distribution, Software Development, User Experience, Web Navigation, Bot Detection, Internet Traffic, Open Source Software, Personal Finance, Stock Market, Portfolio Management, Investment Tools
+tags: Operating Systems, Arch Linux, Linux Distribution, Software Development, Open Source Software, Personal Finance, Stock Market
 ---
 
 Morning Brew for 2026-10-28: 45 items written from 54 hoarded bookmarks and feeds, 9 dropped after a failed retry.

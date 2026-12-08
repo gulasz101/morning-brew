@@ -1,7 +1,7 @@
 ---
 date: 2026-08-19
 slug: 2026-08-19-morning-brew
-tags: AI Agents, Artificial Intelligence, Backend Development, Cloud Computing, DevOps, Kubernetes, Machine Learning, Monitoring, Multi-Agent Systems, Music Production, Music Technology, OSINT, Open Source, Open Source Software
+tags: AI Agents, Artificial Intelligence, Backend Development, Cloud Computing, DevOps, Kubernetes, Machine Learning, Monitoring, Music Technology, OSINT, Open Source, Open Source Software
 ---
 
 # Morning Brew — 2026-08-19

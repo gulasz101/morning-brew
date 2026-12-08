@@ -2,7 +2,7 @@
 title: Morning Brew — 2026-08-25
 date: 2026-08-25
 slug: 2026-08-25-morning-brew
-tags: AI Agents, API Integration, Apple, Apple Silicon, Arch Linux, Artificial Intelligence, Career Advice, Command Line Interface, Command Line Tools, Computer Hardware, Computer Vision, Computing, Cryptocurrency, Cybersecurity
+tags: AI Agents, Apple, Apple Silicon, Arch Linux, Artificial Intelligence, Career Advice, Command Line Interface, Command Line Tools, Computer Hardware, Computer Vision, Computing, Cybersecurity
 ---
 
 # Morning Brew — 2026-08-25

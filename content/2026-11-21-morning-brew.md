@@ -1,7 +1,6 @@
 ---
 date: 2026-11-21
 slug: 2026-11-21-morning-brew
-tags: Map Projections, Python Visualization, Cartopy, Matplotlib, Geographic Mapping, Game Boy Music, hUGETracker, Music Tracker, Chiptune, Game Boy Homebrew, DNS, Internet Exchange, GeoDNS, GTA 6
 ---
 
 Morning Brew for 2026-11-21: 3 items written from 3 hoarded bookmarks and feeds, 0 dropped after a failed retry.

@@ -1,7 +1,7 @@
 ---
 date: 2026-11-05
 slug: 2026-11-05-morning-brew
-tags: Open Source Software, Kubernetes, Bare Metal, Infrastructure Management, Server Provisioning, Virtualization, Android, Linux Terminal, Snapdragon Processors, Mobile Hardware, Online Safety, Web Security, Internet Technology, Scientific Computing
+tags: Open Source Software, Kubernetes, Bare Metal, Virtualization, Android, Web Security, Internet Technology, Scientific Computing
 ---
 
 Morning Brew for 2026-11-05: 49 items written from 53 hoarded bookmarks and feeds, 4 dropped after a failed retry.

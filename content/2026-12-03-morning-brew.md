@@ -1,7 +1,7 @@
 ---
 date: 2026-12-03
 slug: 2026-12-03-morning-brew
-tags: Small Form Factor PC, PC Hardware, Thelio PRIME R5-N2, System76, Music Player Daemon, Fuzzy Search, Vim Keybindings, Muzi, Terminal MPD Client, Markdown, Note-Taking Apps, Local First, Microsoft OneNote, Obsidian
+tags: System76, Markdown
 ---
 
 Morning Brew for 2026-12-03: 54 items written from 54 hoarded bookmarks and feeds, 0 dropped after a failed retry.

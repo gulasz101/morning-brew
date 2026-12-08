@@ -1,7 +1,7 @@
 ---
 date: 2026-10-29
 slug: 2026-10-29-morning-brew
-tags: Machine Learning, Artificial Intelligence, Large Language Models, Natural Language Processing, AI Writing, Retro Gaming, Indie Games, Video Games, Game Publishing, Open Source Software, 3D Modeling, Data Visualization, Computer Graphics, Software Rendering
+tags: Machine Learning, Artificial Intelligence, Large Language Models, Natural Language Processing, Retro Gaming, Video Games, Open Source Software, 3D Modeling, Data Visualization, Computer Graphics
 ---
 
 Morning Brew for 2026-10-29: 35 items written from 36 hoarded bookmarks and feeds, 1 dropped after a failed retry.

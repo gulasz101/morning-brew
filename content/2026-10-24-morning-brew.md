@@ -1,7 +1,7 @@
 ---
 date: 2026-10-24
 slug: 2026-10-24-morning-brew
-tags: Operating Systems, Wayland, Linux Distribution, Ubuntu, Tiling Window Manager, Linux, Open Source Software, System Administration, Troubleshooting, Log Analysis, Multimedia, Audio Conversion, Batch Processing, Cybersecurity
+tags: Operating Systems, Linux Distribution, Linux, Open Source Software, Log Analysis, Multimedia, Cybersecurity
 ---
 
 Morning Brew for 2026-10-24: 27 items written from 27 hoarded bookmarks and feeds, 0 dropped after a failed retry.

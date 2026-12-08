@@ -1,7 +1,7 @@
 ---
 date: 2026-11-19
 slug: 2026-11-19-morning-brew
-tags: AI Chatbots, Usage Policy, Anthropic, Claude, AI Welfare, LittleBit, Low-Bit Quantization, Large Language Models, Model Compression, Latent Factorization, Overtime Management, Open Source Software, Human Resources, Jorani
+tags: Anthropic, Claude, Large Language Models, Open Source Software
 ---
 
 Morning Brew for 2026-11-19: 71 items written from 77 hoarded bookmarks and feeds, 6 dropped after a failed retry.

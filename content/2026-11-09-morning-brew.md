@@ -1,7 +1,7 @@
 ---
 date: 2026-11-09
 slug: 2026-11-09-morning-brew
-tags: Open Source Software, Calibre, Ebooks, Sigil, EPUB Editor, CSS Parsing, Linux, COSMIC Desktop, System76, Cloudflare, Web Security, Slax Linux, Linux Distribution, Operating System
+tags: Open Source Software, Ebooks, CSS Parsing, Linux, System76, Cloudflare, Web Security, Linux Distribution
 ---
 
 Morning Brew for 2026-11-09: 37 items written from 37 hoarded bookmarks and feeds, 0 dropped after a failed retry.

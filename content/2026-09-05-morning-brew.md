@@ -1,7 +1,7 @@
 ---
 date: 2026-09-05
 slug: 2026-09-05-morning-brew
-tags: C, C++, CAPTCHA, DNSSEC, Distro, Documents, Domain Name Service, GNOME, GUI, Go, Graphics, ISO, Internet, JavaScript
+tags: C, C++, CAPTCHA, DNSSEC, Distro, Documents, Domain Name Service, GNOME, GUI, Go, Graphics, Internet, JavaScript
 ---
 
 # Morning Brew — 2026-09-05

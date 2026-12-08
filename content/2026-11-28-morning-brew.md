@@ -1,7 +1,7 @@
 ---
 date: 2026-11-28
 slug: 2026-11-28-morning-brew
-tags: Terminal UI, Textual Framework, Python, Hike, Markdown Browser, Bazzite, WASD Linux, Immutable Linux, KDE Plasma, Linux Gaming, Cssutils, Python Library, Document Object Model, CSS Parsing
+tags: Python, KDE Plasma, CSS Parsing
 ---
 
 Morning Brew for 2026-11-28: 29 items written from 30 hoarded bookmarks and feeds, 1 dropped after a failed retry.

@@ -1,7 +1,7 @@
 ---
 date: 2026-08-18
 slug: 2026-08-18-morning-brew
-tags: Animation, Apple Silicon, Artificial Intelligence, Battery Life, Command Line Tools, Compilers, Computer Hardware, Computer Peripherals, Computing, Computing Hardware, Computing Technology, Customization, Engineering, Full-Text Search
+tags: Animation, Apple Silicon, Artificial Intelligence, Command Line Tools, Computer Hardware, Computing, Computing Hardware, Engineering
 ---
 # Morning Brew — 2026-08-18
 

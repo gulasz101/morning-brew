@@ -1,7 +1,7 @@
 ---
 date: 2026-11-23
 slug: 2026-11-23-morning-brew
-tags: Linux Security, Shirudo, Patch Management, eBPF, Runtime Security, AI Customer Support, Richpanel, OpenAI Models, Customer Support Automation, AI Agents, Human Approval, shadcn, Vercel, UI SDK
+tags: AI Agents
 ---
 
 Morning Brew for 2026-11-23: 33 items written from 37 hoarded bookmarks and feeds, 4 dropped after a failed retry.

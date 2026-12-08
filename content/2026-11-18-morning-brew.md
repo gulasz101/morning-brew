@@ -1,7 +1,7 @@
 ---
 date: 2026-11-18
 slug: 2026-11-18-morning-brew
-tags: Clairic-Flash, Workers AI, Information Extraction, Clairic, Open-Weight Models, Homelab, Servers, Cocktails, Craft Beer, Podcast, Neuromorphic Computing, Artificial Intelligence, Biological Computing, Open Source Software
+tags: Homelab, Servers, Craft Beer, Artificial Intelligence, Open Source Software
 ---
 
 Morning Brew for 2026-11-18: 49 items written from 51 hoarded bookmarks and feeds, 2 dropped after a failed retry.

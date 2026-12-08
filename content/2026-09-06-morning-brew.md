@@ -1,7 +1,7 @@
 ---
 date: 2026-09-06
 slug: 2026-09-06-morning-brew
-tags: ARM, Atom, C, CAPTCHA, CLI, DNSSEC, Discord, Distro, Documents, Domain Name Service, FTP, GTK+, GUI, Go
+tags: ARM, Atom, C, CAPTCHA, CLI, DNSSEC, Distro, Documents, Domain Name Service, FTP, GTK+, GUI, Go
 ---
 
 # Morning Brew — 2026-09-06

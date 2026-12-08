@@ -1,7 +1,7 @@
 ---
 date: 2026-11-14
 slug: 2026-11-14-morning-brew
-tags: Software Engineering, Operating Systems, Artificial Intelligence, Anthropic, Claude, selfhosted, Markdown, Wiki, Raneto, Self-Hosted, Knowledge Base, Linux, Open Source Software, Technical Writing
+tags: Software Engineering, Operating Systems, Artificial Intelligence, Anthropic, Claude, selfhosted, Markdown, Self-Hosted, Linux, Open Source Software
 ---
 
 Morning Brew for 2026-11-14: 42 items written from 46 hoarded bookmarks and feeds, 4 dropped after a failed retry.

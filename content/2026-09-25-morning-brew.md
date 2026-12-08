@@ -1,7 +1,7 @@
 ---
 date: 2026-09-25
 slug: 2026-09-25-morning-brew
-tags: Open Source Software, Command Line Interface, Linux, Networking, Log Viewer, Software Tools, Multimedia, PipeWire, Audio Routing, Terminal User Interface, Container Management, Open Source, Linux Software, Rust Programming
+tags: Open Source Software, Command Line Interface, Linux, Networking, Software Tools, Multimedia, Terminal User Interface, Open Source, Linux Software
 ---
 
 # Morning Brew — 2026-09-25

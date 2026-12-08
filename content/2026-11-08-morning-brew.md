@@ -1,7 +1,7 @@
 ---
 date: 2026-11-08
 slug: 2026-11-08-morning-brew
-tags: Homelab, Artificial Intelligence, Memory Technology, Large Language Models, CPU Computing, Networking, Open Source Software, Bash Scripting, Status Page, Monitoring, Linux, Operating Systems, Cybersecurity, Alpine Linux
+tags: Homelab, Artificial Intelligence, Large Language Models, Networking, Open Source Software, Bash Scripting, Monitoring, Linux, Operating Systems, Cybersecurity
 ---
 
 Morning Brew for 2026-11-08: 20 items written from 20 hoarded bookmarks and feeds, 0 dropped after a failed retry.

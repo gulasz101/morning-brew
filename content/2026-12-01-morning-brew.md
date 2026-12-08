@@ -1,7 +1,7 @@
 ---
 date: 2026-12-01
 slug: 2026-12-01-morning-brew
-tags: Django, Content Management Systems, Wagtail, Bootstrap, Wagtail CRX, Linux, Open Source Software, GUI Applications, Note Taking, Productivity Software, Signal Identification, Software Defined Radio, Artemis, Radio Frequency
+tags: Django, Content Management Systems, Linux, Open Source Software, Note Taking, Productivity Software
 ---
 
 Morning Brew for 2026-12-01: 39 items written from 42 hoarded bookmarks and feeds, 3 dropped after a failed retry.

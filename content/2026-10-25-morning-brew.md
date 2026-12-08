@@ -1,7 +1,7 @@
 ---
 date: 2026-10-25
 slug: 2026-10-25-morning-brew
-tags: Television, Science Fiction, Cyberpunk, Bodily Autonomy, Dystopian Fiction, Linux, Pomodoro Technique, Productivity Tools, Screen Time Tracking, Digital Wellbeing, Computing History, Artificial Intelligence, Natural Language Processing, Chatbots
+tags: Linux, Productivity Tools, Artificial Intelligence, Natural Language Processing, Chatbots
 ---
 
 Morning Brew for 2026-10-25: 34 items written from 35 hoarded bookmarks and feeds, 1 dropped after a failed retry.

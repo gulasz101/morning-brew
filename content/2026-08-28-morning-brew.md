@@ -1,7 +1,7 @@
 ---
 date: 2026-08-28
 slug: 2026-08-28-morning-brew
-tags: AI Agents, AI Tools, Android, Anthropic, App Development, Apps, Artificial Intelligence, Audio Editing, Audio Processing, Browser Automation, C++, CLI, Claude, Cloud Computing
+tags: AI Agents, AI Tools, Android, Anthropic, App Development, Apps, Artificial Intelligence, Audio Editing, Browser Automation, C++, CLI, Claude, Cloud Computing
 ---
 
 # Morning Brew — 2026-08-28

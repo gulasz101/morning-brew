@@ -1,7 +1,7 @@
 ---
 date: 2026-12-05
 slug: 2026-12-05-morning-brew
-tags: Markdown, Haskell, Shake Build System, BlogShake, Static Site Generators, llm.asm, Operating Systems, x86-64 Assembly, Bare Metal, Large Language Models, selfhosted, Pinn, Household Management, Open Source
+tags: Markdown, Operating Systems, Bare Metal, Large Language Models, selfhosted, Open Source
 ---
 
 Morning Brew for 2026-12-05: 47 items written from 50 hoarded bookmarks and feeds, 3 dropped after a failed retry.

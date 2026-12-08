@@ -1,7 +1,7 @@
 ---
 date: 2026-11-27
 slug: 2026-11-27-morning-brew
-tags: Prettier, Open Source, opensource, Code Formatting, open-source, Rust, AI Tooling, Jupyter Notebooks, Markdown, Scientific Publishing, Documentation Tooling, MyST, Macintosh Aesthetics, 1-Bit Aesthetics
+tags: Open Source, opensource, Code Formatting, open-source, Rust, Markdown
 ---
 
 Morning Brew for 2026-11-27: 43 items written from 43 hoarded bookmarks and feeds, 0 dropped after a failed retry.

@@ -1,7 +1,7 @@
 ---
 date: 2026-11-22
 slug: 2026-11-22-morning-brew
-tags: TanStack Redact, JavaScript Performance, React, Bundle Size, Vite, DirectX 12, Vulkan, WDDM 2.2, Windows 7, GPU Drivers, Open Source Software, Command Line Tools, DICOM, DCMTK
+tags: Open Source Software, Command Line Tools
 ---
 
 Morning Brew for 2026-11-22: 37 items written from 40 hoarded bookmarks and feeds, 3 dropped after a failed retry.

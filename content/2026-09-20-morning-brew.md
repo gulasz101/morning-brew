@@ -1,7 +1,7 @@
 ---
 date: 2026-09-20
 slug: 2026-09-20-morning-brew
-tags: Developer Tools, Project Showcase, Open Source, Programming, Software Development, Linux, Technology, Networking, API Development, Developer Community, Operating Systems, Machine Learning, Artificial Intelligence, Data Science
+tags: Developer Tools, Open Source, Programming, Software Development, Linux, Technology, Networking, Operating Systems, Machine Learning, Artificial Intelligence
 ---
 
 # Morning Brew — 2026-09-20

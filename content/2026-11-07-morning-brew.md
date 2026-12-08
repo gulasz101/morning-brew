@@ -1,7 +1,7 @@
 ---
 date: 2026-11-07
 slug: 2026-11-07-morning-brew
-tags: Open Source Software, Operating Systems, Debian, Linux Distribution, Desktop Computing, Version Control, Artificial Intelligence, AI Coding, Software Development, Developer Tools, Java, Kotlin, API Documentation, Bootable Media
+tags: Open Source Software, Operating Systems, Debian, Linux Distribution, Version Control, Artificial Intelligence, Software Development, Developer Tools, Java, API Documentation
 ---
 
 Morning Brew for 2026-11-07: 24 items written from 24 hoarded bookmarks and feeds, 0 dropped after a failed retry.

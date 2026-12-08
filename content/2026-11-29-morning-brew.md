@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29
 slug: 2026-11-29-morning-brew
-tags: selfhosted, AI Assistant, Klacks, Staff Scheduling, Open Source, opensource, open-source, Self-Hosted, Kepubify, Kobo E-Readers, EPUB Conversion, KEPUB, Command-Line Utilities, Kodi
+tags: selfhosted, Open Source, opensource, open-source, Self-Hosted
 ---
 
 Morning Brew for 2026-11-29: 22 items written from 22 hoarded bookmarks and feeds, 0 dropped after a failed retry.
