@@ -227,6 +227,7 @@ On the numbers, the desktop bursts to about 185 W against the laptop's 150 W, an
 
 ## 12. Rmpc - modern terminal-based MPD client - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2022/02/hifi-speakers-system-closeup.jpg)
+**Project:** [Rmpc](https://rmpc.mierak.dev/)
 **Source:** https://www.linuxlinks.com/rmpc-modern-terminal-based-mpd-client/ · **Karakeep:** `a4zamfc70ug6d7ki2rhn9uh8`
 
 **In short:** Rmpc is a Rust terminal client for MPD with album art, Vim-style keys and heavy layout customisation. I would say it looks quite good if you already run MPD, but I have no MPD service in the homelab to attach it to.
@@ -508,6 +509,14 @@ Before anyone panics about mind reading, this needs implanted electrodes and a c
 
 ## 26. 7 Useful Free and Open Source R Linters - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2019/03/coding-linux.png)
+**Projects:**
+- [lintr](https://github.com/r-lib/lintr): Static Code Analysis for R
+- [jarl](https://github.com/etiennebacher/jarl): Just another R linter
+- [flir](https://github.com/etiennebacher/flir): Parse and rewrite R code
+- [flowR](https://github.com/flowr-analysis/flowr): Sophisticated static program analysis framework for the R programming language
+- [checkglobals](https://github.com/JorisChau/checkglobals/): Find (missing) dependencies in R-source code
+- [scilintr](https://github.com/arjunrajlaboratory/scilintr): Scientific code lint for R and Python analysis projects — agent-first design, structured ANALYSIS_OK waivers, 40 rules
+- [box.linters](https://github.com/Appsilon/box.linters): Lintr-compatible linters for box modules in R
 **Source:** https://www.linuxlinks.com/useful-free-open-source-r-linters/ · **Karakeep:** `rw8yxeymeort8qe2jbohrbwn`
 
 **In short:** A roundup of seven free and open source R linters. Nothing here touches any of my projects, since I do not have an R codebase to lint.
@@ -525,6 +534,7 @@ Before anyone panics about mind reading, this needs implanted electrodes and a c
 
 ## 27. SDCC - compiler for embedded C development - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2024/05/7002417-devops.jpg)
+**Project:** [SDCC](https://sourceforge.net/projects/sdcc/)
 **Source:** https://www.linuxlinks.com/sdcc-compiler-embedded-c-development/ · **Karakeep:** `cc1e2s41syzu7rkxoc6ks41z`
 
 **In short:** SDCC is a GPL v2 embedded C compiler suite for small microcontrollers like MCS-51, STM8 and Z80, with assemblers, linkers, simulators and a debugger. I would say it is solid old-school tooling, but none of my projects touch embedded or firmware work.
@@ -600,6 +610,7 @@ The honest catch is ZFS itself. Both tools assume OpenZFS datasets and native se
 
 ## 31. 一个聚合多站成人内容、跨站检索与离线收藏的客户端, by Open-source Projects
 ![](https://opengraph.githubassets.com/1/twobirdsfly/hentai-park)
+**Project:** [HentaiPark](https://github.com/twobirdsfly/hentai-park)
 **Source:** https://www.opensourceprojects.dev/post/hentai-park · **Karakeep:** `lzly391d7y5riiibpfvp0yrb`
 
 **In short:** HentaiPark is an Android-first client that searches, reads, watches and archives adult content across many third-party sites. It is a personal project and a genuinely practical one if you are on Android, but it has no place in my homelab.
