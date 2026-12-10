@@ -595,6 +595,7 @@ The output is meant to be read: measured function by function against Ghidra 12.
 
 ## 31. Claude or Codex draws a plain-English map of your codebase, by Open-source Projects
 ![](https://opengraph.githubassets.com/1/haydenschmitty/floorplan)
+**Project:** [floorplan](https://github.com/haydenschmitty/floorplan)
 **Source:** https://www.opensourceprojects.dev/post/floorplan · **Karakeep:** `erdgfn7ufrg814w8dtzatcan`
 
 **In short:** Floorplan is a Claude Code and Codex plugin that reads a codebase and renders an interactive plain-English map of how it fits together, MIT licensed with zero dependencies on Node 18+. I would say it is useful for onboarding and for checking what an AI assistant actually touched, but it is another map you still have to read yourself.
@@ -740,6 +741,7 @@ It is a large, all-in-one community platform rather than a small focused tool. F
 
 ## 38. GnuCOBOL - compiler for COBOL programs - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2024/05/7060468-devops.jpg)
+**Project:** [GnuCOBOL](https://sourceforge.net/p/gnucobol/code/)
 **Source:** https://www.linuxlinks.com/gnucobol-compiler-cobol-programs/ · **Karakeep:** `rovbqtgfb1minpezz1oae9xy`
 
 **In short:** GnuCOBOL is a free COBOL compiler that translates COBOL to C and then to native binaries, with broad dialect compatibility. I would say it is useful for legacy maintenance, but it has no place in my stack.
