@@ -201,6 +201,13 @@ Morning Brew for 2026-12-12: 20 items written from 25 hoarded bookmarks and feed
 
 ## 11. 7 Useful Free and Open Source Kotlin Linters - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2025/01/019-coding-3.png)
+**Projects:**
+- [ktlint](https://github.com/ktlint/ktlint): An anti-bikeshedding Kotlin linter with built-in formatter
+- [detekt](https://github.com/detekt/detekt): Static code analysis for Kotlin
+- [Konsist](https://github.com/LemonAppDev/konsist): Konsist is a static code analyzer tailored for Kotlin
+- [Ktlint Gradle](https://github.com/JLLeitschuh/ktlint-gradle): A ktlint gradle plugin
+- [Kotlinter Gradle](https://github.com/jeremymailen/kotlinter-gradle): Painless Gradle plugin for linting and formatting Kotlin
+- [faire-detekt-rules](https://github.com/Faire/faire-detekt-rules): An opinionated rule set for detekt
 **Source:** https://www.linuxlinks.com/useful-free-open-source-kotlin-linters/ · **Karakeep:** `w94ro3n5sdeg8hcem4iyt4b9`
 
 **In short:** A roundup of seven free and open source Kotlin linters and Gradle plugins, from ktlint and detekt to Compose-specific rules. Useful reference if you write Kotlin, but there is nothing here I would actually run.
