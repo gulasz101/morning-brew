@@ -208,6 +208,7 @@ So yeah, that's that.
 
 ## 12. Ragnar - dynamic window manager for X11 - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2020/08/Best-Free-Window-Managers.png)
+**Project:** [Ragnar](https://github.com/cococry/ragnar)
 **Source:** https://www.linuxlinks.com/ragnar-dynamic-window-manager-x11/ · **Karakeep:** `jov92q35hwp5xk6w7u6n2cq1`
 
 **In short:** Ragnar is a compact dynamic window manager for X11 built around predefined layouts rather than a tree, written in C by cococry and licensed GPL v3.0. It is a nice piece of desktop software, but it has nothing to do with any of my projects.
@@ -621,6 +622,15 @@ It is aimed at people who already self-host and want their reading to work the s
 
 ## 33. 18 Useful Free and Open Source CSS Parsers - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2025/11/048-css.png)
+**Projects:**
+- [PostCSS](https://github.com/postcss/postcss): Transforming styles with JS plugins
+- [Lightning CSS](https://github.com/parcel-bundler/lightningcss): An extremely fast CSS parser, transformer, bundler, and minifier written in Rust
+- [Rework](https://github.com/reworkcss/rework): Plugin framework for CSS preprocessing in Node.js
+- [tinycss2](https://github.com/Kozea/tinycss2): A tiny CSS parser
+- [rust-cssparser](https://github.com/servo/rust-cssparser): Rust implementation of CSS Syntax Level 3
+- [tree-sitter-css](https://github.com/tree-sitter/tree-sitter-css): CSS grammar for Tree-sitter
+- [ph-css](https://github.com/phax/ph-css): Advanced Java CSS 3 parser and builder
+- [cssutils](https://github.com/jaraco/cssutils): cssutils
 **Source:** https://www.linuxlinks.com/useful-free-open-source-css-parsers/ · **Karakeep:** `j1qu3n3nm25xqaz6fkacjnuk`
 
 **In short:** LinuxLinks lists 18 free and open source CSS parsers for Linux. I would say it is a useful index if you need one, but it is not something I have a job for.
