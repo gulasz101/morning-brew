@@ -45,6 +45,7 @@ Morning Brew for 2026-12-15: 38 items written from 41 hoarded bookmarks and feed
 
 ## 3. HarfRust - text shaping engine - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2025/05/044-font.png)
+**Project:** [HarfRust](https://github.com/harfbuzz/harfrust)
 **Source:** https://www.linuxlinks.com/harfrust-text-shaping-engine/ · **Karakeep:** `eity3x4l9l68yipr0edakxes`
 
 **In short:** HarfRust is a Rust text shaping engine forked from HarfBuzz via RustyBuzz, focused on OpenType shaping rather than full font processing. It is a library, so there is no slot for it in my stack, but it is a clean, memory-safe option for anyone building Rust text rendering.
@@ -456,6 +457,7 @@ The honest caveat is that this is a building block, not a product. It hands you 
 
 ## 25. AngoraOS - Debian-based Linux distribution - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2024/04/Linux-Distributions.png)
+**Project:** [AngoraOS](https://angora.org.tr/en/)
 **Source:** https://www.linuxlinks.com/angoraos-debian-based-linux-distribution/ · **Karakeep:** `og3ei1erofodz9q5q9d9noro`
 
 **In short:** AngoraOS is a Debian 13 desktop distribution with its own Angora Shell and heavy Turkish localisation, and I would say it is not worth it for my setup.
@@ -634,6 +636,7 @@ I read about it, I did not run any of it. My verdict is that it is a fine catalo
 
 ## 33. Rack::App - minimalist web microframework - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2026/01/036-framework.png)
+**Project:** [Rack::App](https://github.com/rack-app/rack-app)
 **Source:** https://www.linuxlinks.com/rackapp-minimalist-web-microframework/ · **Karakeep:** `aastnidzkm16jwm3ot2g873j`
 
 **In short:** Rack::App is a small Ruby web microframework that does routing and HTTP plumbing and leaves business logic alone. I would say it is quite good job for what it is, but I have no Ruby web app to point it at.
