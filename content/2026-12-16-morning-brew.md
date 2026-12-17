@@ -892,6 +892,7 @@ I read this as nostalgia rather than a recommendation. CoffeeScript static site 
 
 ## 45. A self-hostable SOC where every AI agent’s reasoning is recorded, by Open-source Projects
 ![](https://opengraph.githubassets.com/1/beenuar/aisoc)
+**Project:** [AiSOC](https://github.com/beenuar/AiSOC)
 **Source:** https://www.opensourceprojects.dev/post/aisoc · **Karakeep:** `kbru89a9pi6ezo7y2k68uogw`
 
 **In short:** AiSOC is an open-source, self-hostable security operations centre whose AI agents investigate incidents with every prompt and tool call recorded, and it is AGPL-3.0 at version 24.4.0.
@@ -996,6 +997,7 @@ It is aimed at small teams and homelabbers who want a real mail server without b
 
 ## 50. A GUI builder for ImGui that parses and regenerates your C++ code, by Open-source Projects
 ![](https://opengraph.githubassets.com/1/tpecholt/imrad)
+**Project:** [ImRAD](https://github.com/tpecholt/imrad)
 **Source:** https://www.opensourceprojects.dev/post/imrad · **Karakeep:** `o05n7d7mldwus6h6kdllobg5`
 
 **In short:** ImRAD is a visual builder for ImGui that generates C++ and parses it back, so you can keep editing the UI instead of re-exporting. It is a real tool for people who ship ImGui apps, and none of my projects ship one.
