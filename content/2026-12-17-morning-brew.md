@@ -343,6 +343,7 @@ It is free and open source under GPL v3, written in Python and JavaScript, and t
 
 ## 19. Fontdue - font rasterizer - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2025/05/044-font.png)
+**Project:** [Fontdue](https://github.com/mooman219/fontdue)
 **Source:** https://www.linuxlinks.com/fontdue-font-rasterizer/ · **Karakeep:** `cq2pknh5de9xw6xs7sdr0ztq`
 
 **In short:** Fontdue is a Rust font rasterization and text layout library that prioritises rendering speed over load time. I would say it is a solid niche tool with no place in my stack.
@@ -378,6 +379,17 @@ It covers TrueType and OpenType, fractional sizes, grayscale coverage bitmaps, s
 
 ## 21. 10 Useful Free and Open Source Kotlin Code Formatters - LinuxLinks, by LinuxLinks
 ![](https://www.linuxlinks.com/wp-content/uploads/2019/03/coding-linux.png)
+**Projects:**
+- [ktlint](https://github.com/ktlint/ktlint): An anti-bikeshedding Kotlin linter with built-in formatter
+- [ktfmt](https://github.com/Kotlin/ktfmt): A program that reformats Kotlin source code to comply with the common community standard for Kotlin code conventions
+- [Spotless](https://github.com/diffplug/spotless): Keep your code spotless
+- [ktlint-gradle](https://github.com/JLLeitschuh/ktlint-gradle): A ktlint Gradle plugin
+- [Kotlinter](https://github.com/jeremymailen/kotlinter-gradle): Painless, fast ktlint plugin for Gradle
+- [ktlint-gradle-plugin](https://github.com/usefulness/ktlint-gradle-plugin): Painless, fast ktlint plugin for Gradle
+- [ktfmt-gradle](https://github.com/cortinico/ktfmt-gradle): A Gradle plugin to apply ktfmt to your builds
+- [kempt](https://github.com/ZacSweers/kempt): A pre-commit-friendly multi-language source formatter
+- [Kotlin Formatter](https://github.com/block/kotlin-formatter): A CLI and IntelliJ IDEA plugin for formatting Kotlin code, leveraging ktfmt for consistent style enforcement
+- [diKTat](https://github.com/saveourtool/diktat): Strict coding standard for Kotlin and a custom set of rules for detecting code smells, code style issues and bugs
 **Source:** https://www.linuxlinks.com/useful-free-open-source-kotlin-code-formatters/ · **Karakeep:** `mmh1v5rm6qdhhkro0nvdjtp7`
 
 **In short:** A LinuxLinks roundup of ten free and open source Kotlin code formatters, from ktlint and ktfmt to Gradle plugins and multi-language tools like kempt. Useful if you write Kotlin, but nothing in my projects does.
